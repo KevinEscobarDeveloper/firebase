@@ -1,0 +1,23 @@
+.login-container {
+  text-align: center;
+  margin-top: 50px;
+
+  button {
+    padding: 10px 20px;
+    border: none;
+    background: #4285f4;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background: #3367d6;
+    }
+  }
+
+  img {
+    margin-top: 10px;
+    opacity: 1;
+    border: 2px solid red;
+  }
+}

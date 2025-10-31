@@ -1,0 +1,22 @@
+<div class="login-container">
+  <h1>Login con Google</h1>
+
+  @if (!loggedIn()) {
+    <button (click)="login()">Iniciar sesión con Google</button>
+  }
+
+  @if (loggedIn() && user(); as u) {
+    <div class="profile">
+      <h3>Bienvenido, {{ u.name }}</h3>
+      <img
+        [src]="u.picture"
+        alt="Foto de perfil"
+        width="100"
+        height="100"
+        style="border-radius: 50%; margin: 10px 0"
+      />
+      <p>{{ u.email }}</p>
+      <button (click)="logout()">Cerrar sesión</button>
+    </div>
+  }
+</div>
